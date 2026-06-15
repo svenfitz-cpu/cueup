@@ -122,7 +122,7 @@ export function EventDetail({ event }: { event: CueEvent }) {
       <div className="sticky bottom-0 z-20 mt-4 border-t border-line bg-bg/95 px-4 py-4 backdrop-blur">
         <button className="w-full rounded-xl bg-lime py-4 text-center font-extrabold text-black transition active:scale-[0.98]">
           {event.priceEur === null
-            ? "Kostenlos eintragen"
+            ? "Kostenlos anmelden"
             : `Ticket sichern · ${event.priceEur} €`}
         </button>
       </div>

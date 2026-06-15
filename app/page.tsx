@@ -11,8 +11,14 @@ export default function Home() {
       </p>
       <div className="flex w-full flex-col gap-3">
         <Link
-          href="/events"
+          href="/fan"
           className="rounded-xl bg-lime px-6 py-3.5 font-extrabold text-black transition active:scale-[0.98]"
+        >
+          👤 Meine Sicht (Fan-Demo)
+        </Link>
+        <Link
+          href="/events"
+          className="rounded-xl border border-line px-6 py-3.5 font-extrabold transition active:scale-[0.98]"
         >
           🎟️ Events &amp; CrewUp
         </Link>
