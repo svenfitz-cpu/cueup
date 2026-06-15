@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Basis: tiefes Off-Black, augenschonend beim Endlos-Scrollen */
+  --color-bg: #0a0a0b;
+  --color-surface: #141417;
+  --color-surface-2: #1d1d22;
+  --color-line: #2a2a31;
+  --color-muted: #8a8a93;
+
+  /* Akzent 1: elektrisierendes Neon-Limettengrün (CTA / Status) */
+  --color-lime: #b4ff2e;
+
+  /* Akzent 2: knalliges Cyber-Pink (Preise / VIP / Highlights) */
+  --color-pink: #ff1b8d;
+
+  --font-display: var(--font-sora);
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: #fff;
+}
+
+/* dezenter, dunkler Scrollbar-Look passend zur Club-Atmosphäre */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
